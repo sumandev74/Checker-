@@ -88,8 +88,8 @@ def bs(text):
     return "".join(_BOLD_SANS_MAP.get(c, c) for c in str(text))
 
 # ====================== CONFIG ======================
-API_ID = int(os.getenv("34816338", ""))
-API_HASH = os.getenv("95c1288cb3b7f5638523207f9fd87b2e", "")
+API_ID = int(os.getenv("API_ID", "34816338"))
+API_HASH = os.getenv("API_HASH", "95c1288cb3b7f5638523207f9fd87b2e")
 BOT_TOKEN = os.getenv("BOT_TOKEN", "8645487533:AAGgg634iuJAqx8_BG7FfbQ7klBLF8-OXns")
 ADMIN_ID = json.loads(os.getenv("ADMIN_ID", "[8318925500]"))
 HIT_CHANNEL_ID = int(os.getenv("HIT_CHANNEL_ID", "-1003562622128"))
