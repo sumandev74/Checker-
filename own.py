@@ -98,6 +98,9 @@ JOIN_CHANNEL_ID = int(os.getenv("JOIN_CHANNEL_ID", "-1003872951210"))
 JOIN_GROUP_LINK = os.getenv("JOIN_GROUP_LINK", "https://t.me/+7qotdtHQxlM1YzJl")
 JOIN_CHANNEL_LINK = os.getenv("JOIN_CHANNEL_LINK", "https://t.me/+oaLrBdRW2l9mYzY9")
 FORCE_JOIN_IMAGES = ["", ""]
+# ====================== CLIENT ======================
+client = TelegramClient('shopify_x_bot', API_ID, API_HASH)
+client_instance = client
 
 # ONLY SHOPIFY API
 API_BASE_URL = os.getenv("API_BASE_URL", "https://web-production-92c8c.up.railway.app/shopify")
